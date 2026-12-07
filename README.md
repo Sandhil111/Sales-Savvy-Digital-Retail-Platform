@@ -1,4 +1,4 @@
-# Sales Savvy — Full-Stack E-Commerce Application
+Sales Savvy – Digital Retail Platform 
 
 Sales Savvy is a full-stack e-commerce application built using React, Spring Boot and MySQL. It allows customers to browse products, manage their shopping cart and make payments through Razorpay.
 
